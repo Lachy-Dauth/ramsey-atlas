@@ -12,7 +12,10 @@ for (const r of data.records) {
   for(const key of ['lowerSource','upperSource']) assert(data.sources[r[key]],`Missing source: ${r.id} ${key}`);
   for(const id of r.supportingSources) assert(data.sources[id],`Missing further source: ${id}`);
   assert(r.lowerEvidence && r.upperEvidence,`Missing evidence status: ${r.id}`);
-  assert.equal(r.checkedDate,data.checkedDate);
+  // Individual records may be checked after the last catalogue-wide review.
+  const date=new Date(r.checkedDate);
+  assert(Number.isFinite(date.getTime())&&date.toISOString().slice(0,10)===r.checkedDate,`Invalid check date: ${r.id}`);
+  assert(r.checkedDate>=data.checkedDate,`Check predates catalogue review: ${r.id}`);
 }
 for(const s of Object.values(data.sources)) {
   assert.equal(new URL(s.url).protocol,'https:');
