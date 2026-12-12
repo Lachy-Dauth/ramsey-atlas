@@ -202,6 +202,20 @@
       "status": "author-reported witness in public repository, not independently checked here",
       "url": "https://github.com/ypwang61/ScaleAutoResearch-Ramsey"
     },
+    "Eser-2026": {
+      "title": "A six-colour Schur partition of {1, …, 545}",
+      "authors": "Onur Eşer",
+      "date": "2026-12-12",
+      "status": "preprint, version 1",
+      "url": "https://github.com/Hephaestus-Zero/schur-545/releases/tag/v1"
+    },
+    "Eser-2026-witness": {
+      "title": "Six colour classes of K₅₄₆ (graph6)",
+      "authors": "Onur Eşer",
+      "date": "2026-12-12",
+      "status": "author-supplied witness accompanying the preprint",
+      "url": "https://github.com/Hephaestus-Zero/schur-545/blob/v1/anc/K546-six-colors.g6"
+    },
     "join-construction": {
       "title": "Complete join in colour three: construction and derivation",
       "authors": "Ramsey Atlas",
@@ -5205,17 +5219,20 @@
         3,
         3
       ],
-      "lower": 538,
+      "lower": 547,
       "upper": 1838,
-      "lowerSource": "FreSw",
+      "lowerSource": "Eser-2026",
       "upperSource": "survey-18",
-      "lowerLocation": "Section 6.1, pp. 55–57",
+      "lowerLocation": "Corollary 3, p. 5",
       "upperLocation": "Section 6.1, pp. 55–57",
-      "lowerEvidence": "Published",
+      "lowerEvidence": "Eşer, preprint v1 (2026), Corollary 3. An OpenAI Codex agent found the Schur colouring.",
       "upperEvidence": "Published dynamic survey",
-      "supportingSources": [],
-      "note": "Upper follows from the survey, §6.1(a).",
-      "checkedDate": "2026-09-26"
+      "supportingSources": [
+        "Eser-2026-witness",
+        "FreSw"
+      ],
+      "note": "On vertices 0 to 545, colour each edge by the Schur colour of its length. A monochromatic triangle would give a monochromatic sum of the two shorter lengths. The upper bound follows from the survey, §6.1(a).",
+      "checkedDate": "2026-12-12"
     },
     {
       "id": "r-3-3-3-3-3-3-3",
